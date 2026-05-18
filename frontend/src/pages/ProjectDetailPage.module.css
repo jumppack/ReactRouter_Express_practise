@@ -1,0 +1,73 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header {
+  margin-bottom: var(--spacing-6);
+}
+
+.backBtn {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-4);
+}
+
+.backBtn:hover {
+  color: var(--color-primary);
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  display: inline-block;
+  margin-right: var(--spacing-4);
+}
+
+.status {
+  font-size: 0.875rem;
+  padding: 4px 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  vertical-align: middle;
+}
+
+.tabsContainer {
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: var(--spacing-6);
+}
+
+.fakeTabs {
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.tabBtn {
+  padding: var(--spacing-2) var(--spacing-1);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  margin-bottom: -1px;
+}
+
+.tabBtn:hover {
+  color: var(--text-primary);
+}
+
+.activeTab {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}

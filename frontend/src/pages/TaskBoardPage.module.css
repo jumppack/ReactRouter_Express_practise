@@ -1,0 +1,70 @@
+.board {
+  display: flex;
+  gap: var(--spacing-4);
+  height: 100%;
+  overflow-x: auto;
+  padding-bottom: var(--spacing-4);
+}
+
+.column {
+  flex: 1;
+  min-width: 300px;
+  background: var(--bg-surface-hover);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: var(--spacing-3);
+  border: 1px solid var(--border-color);
+}
+
+.columnHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-4);
+  padding: 0 var(--spacing-2);
+}
+
+.columnHeader h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.count {
+  background: var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.taskList {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  overflow-y: auto;
+}
+
+.taskCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-4);
+  cursor: grab;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.taskCard:active {
+  cursor: grabbing;
+}
+
+.taskCard:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary-light);
+}
